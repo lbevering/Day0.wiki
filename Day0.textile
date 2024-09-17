@@ -11,4 +11,5 @@ ctf 04 Bash Activity
 find / -inum 4026532575 -printf "%f\n" 2>/dev/null
 
 cut command is used to "cut" a piece of a file out and print to the screen
-awk 
+awk -F(field seperator) '{print $!}' (what your awking)         <--- used to print stuff from what your awking one like at a time
+
