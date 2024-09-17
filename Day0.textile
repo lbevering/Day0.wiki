@@ -19,5 +19,15 @@ cut command is used to "cut" a piece of a file out and print to the screen
 used to print stuff from what your awking one like at a time
 awk -F(field seperator) '{print $!}' (what your awking)
 
+sort -n = numbers in order
+sort -nr = numbers in reverse
+
+-e is expression for multiple sed patterns. s is start. g is global. first field is whats being replaced by second field
+d deletes entire line. $ means end of line.
+sed -e 's/chicken/hamburger/g' -e 's/pepperoni/sausage/' pizza.txt
+
+
+
+
 
 
