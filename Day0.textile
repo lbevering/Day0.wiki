@@ -45,7 +45,16 @@ fi
 
 tar -czf
 
+awk -F: '$3 > 3 && $7 == "/bin/bash" { print $1 }' $HOME/passwd > $HOME/SED/names.txt
+dmesg | egrep 'CPU|BIOS' | egrep -vi 'usable|reserved' | cut -d] -f2-
+sed -n '/\/bin\/sh$/d; /\/bin\/false$/d; p' $HOME/passwd > $HOME/PASS/passwd.txt
+grep -oP '\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}' StoryHiddenIPs | sort | uniq -c | sort -r
+ls -l $HOME/CUT | cut -d: -f2 -s | cut -d' ' -f2 | cut -d. -f1,2 -s > $HOME/CUT/names
+find / -inum 4026532575 -printf "%f\n" 2>/dev/null
+find /var -empty -printf '%i %f\n'
+find ~/1123 -name '*.txt' ! -name '*~.txt' -exec cp {} ~/CUT \;
 
+find / -name "*.bin" 2>/dev/null | rev | cut -d/ -f1 | rev
 
 
 
