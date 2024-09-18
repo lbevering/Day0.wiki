@@ -56,5 +56,11 @@ find ~/1123 -name '*.txt' ! -name '*~.txt' -exec cp {} ~/CUT \;
 
 find / -name "*.bin" 2>/dev/null | rev | cut -d/ -f1 | rev
 
+cat /etc/shadow | sort -t: -k3 -n       sorts numerically with the third column
+
+ls -l | wc -l
+
+
+
 
 
