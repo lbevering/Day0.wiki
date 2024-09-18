@@ -43,3 +43,9 @@ else
      echo no tax at commissary
 fi
 
+tar -czf
+
+
+
+
+
