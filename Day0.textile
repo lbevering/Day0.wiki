@@ -17,7 +17,8 @@ find / -inum 4026532575 -printf "%f\n" 2>/dev/null
 cut command is used to "cut" a piece of a file out and print to the screen
 
 used to print stuff from what your awking one like at a time
-awk -F(field seperator) '{print $!}' (what your awking)
+awk -F(field seperator) '{print $1}' (what your awking)
+
 
 sort -n = numbers in order
 sort -nr = numbers in reverse
@@ -43,6 +44,7 @@ else
      echo no tax at commissary
 fi
 
+tar ball
 tar -czf
 
 awk -F: '$3 > 3 && $7 == "/bin/bash" { print $1 }' $HOME/passwd > $HOME/SED/names.txt
