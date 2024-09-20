@@ -17,7 +17,7 @@ find / -inum 4026532575 -printf "%f\n" 2>/dev/null
 cut command is used to "cut" a piece of a file out and print to the screen
 
 used to print stuff from what your awking one like at a time
-awk -F(field seperator) '{ print $1 }' (what your awking)
+awk -F(field seperator) '{print $1}' (what your awking)
 
 
 sort -n = numbers in order
@@ -47,7 +47,7 @@ fi
 tar ball
 -exec tar -czf $var {} +
 
-awk -F: '$3 > 3 && $7 == "/bin/bash" { print $1 }' $HOME/passwd > $HOME/SED/names.txt
+awk -F: '$3 > 3 && $7 == "/bin/bash" {print $1}' $HOME/passwd > $HOME/SED/names.txt
 dmesg | egrep 'CPU|BIOS' | egrep -vi 'usable|reserved' | cut -d] -f2-
 sed -n '/\/bin\/sh$/d; /\/bin\/false$/d; p' $HOME/passwd > $HOME/PASS/passwd.txt
 grep -oP '\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}' StoryHiddenIPs | sort | uniq -c | sort -r
