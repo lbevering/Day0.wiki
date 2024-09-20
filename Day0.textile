@@ -65,8 +65,7 @@ ls -1 | wc -l
 touch -d (modify date and time)
 touch -t (just time)
 
-
--maxdepth 1
+file (options) (where) -maxdepth 1
 
 
 
